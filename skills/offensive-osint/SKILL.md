@@ -3443,6 +3443,7 @@ python3 skills/offensive-osint/scripts/h1_reference.py --top-voted --query "XSS"
 | BNB Chain | [BSCScan](https://bscscan.com/) |
 | Polygon PoS | [PolygonScan](https://polygonscan.com/) |
 | Solana | [Solscan](https://solscan.io/) |
+| Nano (XNO) | [Nanexplorer](https://nanexplorer.com/) |
 | Multi-chain | [OKLink](https://www.oklink.com/) (freemium), [Cielo](https://cielo.io/) |
 
 ### 30.2 L2 / Rollup Explorers
