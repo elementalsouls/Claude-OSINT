@@ -9,6 +9,10 @@ and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### `offensive-osint` — docs: Nano (XNO) explorer in §30.1
+
+- §30.1 Blockchain Explorers: added Nanexplorer for Nano (XNO) — account chains (send / receive blocks), balances, receivable funds and representatives for `nano_` addresses.
+
 ### `offensive-osint` — docs: TGScope in §38
 
 - §38 Telegram & Messaging Intelligence: added TGScope — dates a Telegram channel from its numeric ID (creation-date / age estimate), plus a free search over public channels that matches by meaning in any language.
